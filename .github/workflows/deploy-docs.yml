@@ -83,7 +83,7 @@ jobs:
       # build-preview.yml, which run build-docs first.
       - name: Download latest docs (current run)
         id: current-latest
-        uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: docs-latest
           path: dist
@@ -91,7 +91,7 @@ jobs:
 
       - name: Download preview docs (current run)
         id: current-preview
-        uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: docs-preview
           path: dist/preview
@@ -270,7 +270,7 @@ jobs:
       # Consumed by deploy-pages within this run; durable cross-run recovery is R2, not this
       # artifact, so default retention is fine.
       - name: Upload merged artifact
-        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: dist
 
